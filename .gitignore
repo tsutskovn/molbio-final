@@ -1,0 +1,9 @@
+.venv-microscopy/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.so
+*.dylib
+*.pyd
